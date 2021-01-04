@@ -14,3 +14,7 @@
 * **ACTIVE**: This states the status of the unit and shows whether it is active or not.
 * **SUB**: This provides more detailed information about the unit, which will vary depending on the type of unit, state, and the method the unit runs in.
 * **DESCRIPTION**: This short description contains what each unit is and what it does.
+
+## References
+
+* [What is Systemctl? An In-Depth Overview](https://www.liquidweb.com/kb/what-is-systemctl-an-in-depth-overview/)
