@@ -1,5 +1,16 @@
 # Systemd List of Units
-* status (on, off, error)
-* boot status (enabled,disabled)
-* Name
-* Description
+
+## Functionality
+
+* Starting or stopping a service.
+* Restarting or reloading a service.
+* Enable or disable a service.
+* Displays all the active systemd services on your server.
+
+### Display List of Services
+
+* **UNIT**: The name of the systemd unit.
+* **LOAD**: This indicates if the unit’s configuration is being loaded by systemd. If it is, the configuration is stored in the server’s memory.
+* **ACTIVE**: This states the status of the unit and shows whether it is active or not.
+* **SUB**: This provides more detailed information about the unit, which will vary depending on the type of unit, state, and the method the unit runs in.
+* **DESCRIPTION**: This short description contains what each unit is and what it does.
