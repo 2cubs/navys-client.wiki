@@ -13,6 +13,8 @@
 * **SUB**: This provides more detailed information about the unit, which will vary depending on the type of unit, state, and the method the unit runs in.
 * **DESCRIPTION**: This short description contains what each unit is and what it does.
 
+Services can be grouped into categories. Grouping must be customizable through the configuration file.
+
 # References
 
 * [What is Systemctl? An In-Depth Overview](https://www.liquidweb.com/kb/what-is-systemctl-an-in-depth-overview/)
