@@ -1,5 +1,5 @@
 # Minimal
-* Systemd list of units
+* [[Systemd list of units]]
   * Start, Stop, Restart
   * Enable, Disable
 * System information
@@ -19,17 +19,11 @@
 * Simple SQL command executor (proxy to server’s database)
 * User control/Permissions/Authorization
 
-# advanced
+# Advanced
 * (Containers?)
 * SMB/NFS
 * Networking
 * LDAP
 * iptables
 * (fail2ban?)
-
-# Systemd services
-* status (on, off, error)
-* boot status (enabled,disabled)
-* Name
-* Description
 
