@@ -1,5 +1,5 @@
 # Minimal
-* [[Systemd list of units]]
+* [[Service control|Systemd list of units]]
 * System information
   * Host name
   * OS name
