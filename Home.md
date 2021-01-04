@@ -1,7 +1,5 @@
 # Minimal
 * [[Systemd list of units]]
-  * Start, Stop, Restart
-  * Enable, Disable
 * System information
   * Host name
   * OS name
