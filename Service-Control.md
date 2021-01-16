@@ -2,7 +2,7 @@
 
 * Starting or stopping a service. The _start_ command can only be used on systemd services that are not currently running, and the _stop_ command used only with running services.
 * Rerunning (restarting or reloading) a service. A running service can be restarted (reloaded) using the _rerun_ command to avoid stopping and starting it manually.
-* Enable or disable a service.
+* Enable or disable a service. THe _enable_ commands activates the automatic startup of a service at boot time. The disable command prevents the automatic startup of a service at boot time, leaving it inactive until it started manually.
 * Displays all the active systemd services on your server.
 
 ## Display List of Services
