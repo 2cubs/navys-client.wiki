@@ -1,7 +1,7 @@
-The following attributes of the server displayed:
+The following characteristics of the server displayed:
 * Host name
 * OS name
 * Kernel
 * RAM
-* Graphics Card
-* SSD/HDD
+* Graphics card
+* Hard drive
