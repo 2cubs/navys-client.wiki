@@ -1,12 +1,6 @@
 # Minimal
 * [[Service control]]
-* System information
-  * Host name
-  * OS name
-  * Kernel
-  * RAM
-  * Graphics Card
-  * SSD/HDD
+* [[System information]]
 * Minimal server local user management
 * Backing-up plan
 
